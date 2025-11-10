@@ -1,8 +1,11 @@
 # Admission-Chatbot-Enquiry
 An interactive Admission Enquiry Chatbot built using HTML, CSS, JavaScript, and Java HTTP Server. It provides instant answers to college admission-related queries like deadlines, requirements, scholarships, and campus details with a clean UI and responsive design.
+
+
 <img width="1840" height="867" alt="Screenshot 2024-09-19 001056" src="https://github.com/user-attachments/assets/2ba41691-e1ea-4e2d-b267-ca2df694f8a3" />
 
-<img width="1840" height="867" alt="Screenshot 2024-09-19 001056" src="https://github.com/user-attachments/assets/a48a3378-4b11-46a2-a96a-c2c087607612" />
+<img width="628" height="612" alt="Screenshot 2024-09-19 001156" src="https://github.com/user-attachments/assets/a7144439-15a3-4ec7-9798-504cc912a829" />
+
 
 <img width="628" height="624" alt="Screenshot 2024-09-19 001333" src="https://github.com/user-attachments/assets/32675600-a13a-4aa7-937e-4f31509ee0b5" />
 
